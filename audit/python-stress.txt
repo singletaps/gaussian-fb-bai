@@ -1,0 +1,88 @@
+SHA-256 matched all three certificates
+K >= 6, polynomial: 23/27 341/81 677/81 6104/729 1043/243 233/243 29/729
+K >= 6, polynomial: 11/27 119/54 382/81 3667/729 5935/2187 8233/13122 158/6561
+K = 5, Q = 17/80 bound 6627/465125 < 3/200
+K = 5, Q = 31/100 bound 36130877/573049000 < 127/2000
+K = 3 variance obstruction 529/2400 < 2/9
+K = 4 variance obstruction 121/648 < 3/16
+Stopped count vectors: 3123
+PASS
+K = 3 p_min in (0, Fraction(1, 3)) vertices checked: 3
+K = 4 p_min in (0, Fraction(1, 12)) vertices checked: 6
+K = 4 p_min in (Fraction(1, 12), Fraction(1, 8)) vertices checked: 6
+K = 4 p_min in (Fraction(1, 8), Fraction(1, 4)) vertices checked: 5
+PASS
+Three-arm terminal checks: 47
+Two-arm even budgets checked at 1/8
+Finite mesh game K = 3 N = 5, half = 2 value 1/10 states 1028 mesh allowance 1/2 time allowance 2 sqrt( 3/2 )
+Finite mesh game K = 4 N = 5, half = 1 value 1/15 states 347 mesh allowance 1 time allowance 2 sqrt( 2 )
+PASS
+========================================================================
+THEOREM 1: Elementary Rational Disproof E*(3) <= 7/64 < 1/9
+========================================================================
+  PASS: 7/64 = 0.10937500 < 1/9 = 0.11111111 (gap = 1/576)
+========================================================================
+THEOREM 2: Sharp Algebraic Converse E*(3) <= (13*sqrt(13) - 46)/8
+========================================================================
+  PASS: (13*sqrt(13)-46)/8 = 0.1090208226 < 7/64 = 0.1093750000
+========================================================================
+THEOREM 3: Exact Elementary Lower Bound E*(3) >= 125/1152 (a = 5/12)
+========================================================================
+  PASS: f_3(p) >= 125/1152 = 0.1085069444 on all of S_1(5/12) for ALL unit-gap matrices.
+========================================================================
+THEOREM 4: Exact Elementary Lower Bound E*(4) >= 2107/22500 (a = 3/10)
+========================================================================
+  [0] PASS: Generalized asymmetric doubly-centered identity verified symbolically.
+  [1] PASS: Case 1 (max p <= 3/10) proved exact >= 2107/22500 = 0.0936444444
+  [3] PASS: Case 3 (p1>=p2>=p3=3/10) proved exact >= 12041/125000 = 0.096328 > 3/32
+  [4a] PASS: Case 4a (p2=3/10, p1>=1/2) proved exact >= 3/32 = 0.093750
+  [4b-I] PASS: Subdomain I (p1 in [3/10, 4/10]) single-box exact Bernstein min = +2.6966e-05 > 0 (40 coeffs)
+  [4b-II] PASS: Subdomain II (p1 in [4/10, 5/10]) single-box (elev +3) exact Bernstein min = +2.2143e-06 > 0 (112 coeffs)
+  [4b-p4=0] PASS: Boundary p4=0 (3-element support, D=0) exact Bernstein min(H2/2 - 3/32) = +9.6220e-03 > 0
+========================================================================
+PROPOSITION 1: Exact Convex-Duality Obstruction for K=4 (a > 1/4 and a <= 1/4)
+========================================================================
+  [Half 1] PASS: a > 1/4 gives exact 3/32 - 0.5*Var_j = (4a - 1)^3 / (288a) > 0 for all j.
+  [Half 2] PASS: p1 in [0, 1/4], p2 = 5/8 exact 1D Bernstein min(3/32 - 0.5*Var_j) = +0.001770 > 0 for all j.
+========================================================================
+THEOREM 6 (K=3 STRICT SEPARATION): Exact checks for E*(3) > 125/1152
+========================================================================
+  [A1] PASS: Phase-1 Stage-0 uniform pilot (m0=floor(t1/100)) zero-loss verified (Case B2' >= 9/80 = 0.112500, tail rate = 3/25 = 0.12 > 125/1152).
+  [A2] PASS: Exact 3x3 SOS identity verified symbolically.
+  [A3] PASS: Quantitative stability verified (||p-p*||_1 < 3/4*s_eta, |M_ij - c_j - M*_ij| < 43/24*s_eta = 8.958333e-04).
+  [A4] PASS: 2-Cutoff Matrix Lemma verified! On S_1(37/100): M* >= 629/5760 (0.10920139), perturbed M >= 25031/230400 (0.10864149) > (125+eta_0)/1152 (0.10850694).
+  [A5] PASS: Full-space exponent E_final - 125/1152 = 1.2082e-33 > 0 (EXACT RATIONAL > 0)!
+  PASS — deterministic checks for Theorem 6
+========================================================================
+THEOREM 7 (K=3 SHARP CONVERSE): Exact checks for E*(3) <= 543/5000
+========================================================================
+  [B1] PASS: All 5 analytic boundary faces (Terminal, 3B, 3A, Face 2 [0,1/3], Face 2 [6/5,5/4]) verified <= 125/1152 in exact SymPy with ||nu||_inf <= 1.
+  [B2] PASS: Pure-Fraction tree certificate verified in 0.49s!
+       Leaves = 164, |H_adv| = 185 fixed unit-gap instances (indep. of n),
+       Global bound M_0 = max(||theta||_inf, ||nu||_inf) = 1 (1.0000),
+       Worst exact leaf value = 0.1086000000 <= 543/5000 = 0.1086000000!
+  PASS — deterministic checks for Theorem 7
+========================================================================
+THEOREM 8 (BARRIER A — CLASS-SCORE HJI CEILING): Exact checks for D_HJI(f_3) = 125/1152
+========================================================================
+  [C1] PASS: Exact Moat Lemma verified symbolically on all |d| <= 5/12 (min q0 = 2679.13 > 0, all 3 columns <= 125/1152).
+  [C2] PASS: Exact non-smooth comparison constants verified (col range <= 251/200 < 3/2, V_N(0) <= 125/1152 + 2*sqrt(6)/(3*sqrt(N))).
+  PASS — deterministic checks for Theorem 8
+========================================================================
+THEOREM 9 (BARRIER B — 3-FIXED-INSTANCE FLOOR): Exact checks for > 543/5000
+========================================================================
+  [D1] PASS: Exact attainment verified in SymPy: E*_3-inst(M_Thm2) = (13*sqrt(13)-46)/8 = 0.1090208226.
+  [D2] PASS: Exact localization (B2, B1, A) and 5-cycle dual identities verified symbolically.
+  [D3] PASS: Pure-Fraction concave-dual certificate verified in 6.46s!
+       Total exact leaves = 7408 (Case B1 = 968, Case A = 6440),
+       Worst vertex Psi(p, q) = 0.1086200191 >= 5431/50000 = 0.1086200000 > 543/5000!
+  PASS — deterministic checks for Theorem 9
+
+[--fast] Skipped full K=4 certificate check; run without --fast (or verify_k4_exact_proof.py) for Theorem 5.
+PASS — quick (Theorem 5 omitted) deterministic checks and certificates
+Additional floating-point diagnostic. This is not proof evidence.
+========================================================================
+STRESS TEST: 2,000 random unit-gap matrices & simplex weights (K=3, K=4)
+========================================================================
+  K=3 (a=0.4167, target=0.10850694): 1000/1000 passed! min_seen=0.12074379
+  K=4 (a=0.3000, target=0.09364444): 1000/1000 passed! min_seen=0.11480420

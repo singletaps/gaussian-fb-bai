@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Preserve generated inputs byte-for-byte across platforms.
+lean/GaussianBAI/Certs/*.lean -text
+verification/small_k/*certificate.json -text
+*.gz binary

@@ -1,0 +1,15 @@
+Checking GaussianBAI.K4.ReplaySpec
+replaying GaussianBAI.K4.ReplaySpec
+PASS GaussianBAI.K4.ReplaySpec
+Checking GaussianBAI.K4.IntDualSound
+replaying GaussianBAI.K4.IntDualSound
+PASS GaussianBAI.K4.IntDualSound
+Checking GaussianBAI.K4.ReplaySound
+replaying GaussianBAI.K4.ReplaySound
+PASS GaussianBAI.K4.ReplaySound
+Checking GaussianBAI.Theorem8_K3HjiCeiling
+replaying GaussianBAI.Theorem8_K3HjiCeiling
+PASS GaussianBAI.Theorem8_K3HjiCeiling
+Checking GaussianBAI.Theorem7_K3SharpConverse
+replaying GaussianBAI.Theorem7_K3SharpConverse
+PASS GaussianBAI.Theorem7_K3SharpConverse

@@ -1,0 +1,166 @@
+[1/5] Checking the certificate files
+SHA-256 matched all three certificates
+[2/5] Building the library and both native readers
+Build completed successfully (4148 jobs).
+Build completed successfully (18 jobs).
+[3/5] Checking named declarations and imported library modules
+'GaussianBAI.Base.variance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Base.no_fixed_cutoff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Base.no_fixed_cutoff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Base.variance_with_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem1.unitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem1.pathwise_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem1.rate_lt_benchmark3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem2.unitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem2.pathwise_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem2.BSharp_lt_7_64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem2.BSharp_lt_benchmark3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.theorem3_k3_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.theorem3_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Prop1.proposition1_convex_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.asymmetric_doubly_centered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem4.theorem4_k4_static_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem6.stage0_zero_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem6.lemma2_two_cutoff_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem6.pruned_ball_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem6.theorem6_final_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.shift_menu_size' does not depend on any axioms
+'GaussianBAI.Theorem7.boundary_exhaustiveness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.checkConvTree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.middle_wedge_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.theorem7_causal_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.theorem7_sharp_converse_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem7.rate_lt_BSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.exact_moat_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.theorem8_finite_N_tuning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.near_maximizer_locks_moat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.theorem8_bellman_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.theorem8_bellman_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem8.theorem8_exact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem9.theorem9A_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem9.checkB1Tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem9.checkATree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem9.theorem9B_universal_3inst_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.Theorem9.four_tier_separation_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.primal_dual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.primal_dual_persp3_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.box3_quad_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.coupled_3regime_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkB2PerspVertInt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.tailA_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.tailB1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.tailB2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.center_ball_dual_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.center_ball_inner_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.center_ball_inner_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkDC4Tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.cert_sparse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.part4_giant_origin_center_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkTagged5_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.rank1_corner_dual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.part5_all_12_corner_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkGridCoverBool_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.unpackDual4Int_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.evalDual4NumInt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.hessianDiagNumInt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.dualLB4_ge_of_inConv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.verifySliceDual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkSliceCenter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkSliceCorner_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkSliceTree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.verifyInteriorDual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkInteriorEmpty_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkInteriorCenter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkInteriorBlockCenter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkInteriorPiece_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianBAI.K4.checkInteriorBlock_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+module GaussianBAI.Base.Projection
+module GaussianBAI.Base.Correction
+module GaussianBAI.Base.Moments
+module GaussianBAI.Base.FiveScalar
+module GaussianBAI.Base.FiveMoment
+module GaussianBAI.Base.Large
+module GaussianBAI.Base.Main
+module GaussianBAI.Base.Small
+module GaussianBAI.Base.Reference
+module GaussianBAI.Base.ReferenceSmall
+module GaussianBAI.Base.Complete
+module GaussianBAI.Defs
+module GaussianBAI.Bernstein
+module GaussianBAI.Theorem1_K3RationalConverse
+module GaussianBAI.Theorem2_K3AlgebraicConverse
+module GaussianBAI.Theorem3_K3LowerBound
+module GaussianBAI.Prop1_K4ConvexObstruction
+module GaussianBAI.Certs.Thm4BernData
+module GaussianBAI.Theorem4_K4StaticBound
+module GaussianBAI.Theorem6_K3StrictSeparation
+module GaussianBAI.Certs.K3ConverseData
+module GaussianBAI.Theorem7_K3SharpConverse
+module GaussianBAI.Theorem8_K3HjiCeiling
+module GaussianBAI.Certs.K3Thm9Types
+module GaussianBAI.Certs.K3Thm9B1S0
+module GaussianBAI.Certs.K3Thm9B1S1
+module GaussianBAI.Certs.K3Thm9AS0
+module GaussianBAI.Certs.K3Thm9AS1
+module GaussianBAI.Certs.K3Thm9AS2
+module GaussianBAI.Certs.K3Thm9AS3
+module GaussianBAI.Certs.K3Thm9AS4
+module GaussianBAI.Certs.K3Thm9AS5
+module GaussianBAI.Certs.K3Thm9AS6
+module GaussianBAI.Certs.K3Thm9AS7
+module GaussianBAI.Certs.K3Thm9AS8
+module GaussianBAI.Certs.K3Thm9AS9
+module GaussianBAI.Certs.K3Thm9AS10
+module GaussianBAI.Certs.K3Thm9AS11
+module GaussianBAI.Certs.K3Thm9AS12
+module GaussianBAI.Certs.K3Thm9AS13
+module GaussianBAI.Certs.K3Thm9AS14
+module GaussianBAI.Certs.K3Thm9All
+module GaussianBAI.Theorem9_K3ThreeInstFloor
+module GaussianBAI.K4.IntDual
+module GaussianBAI.K4.DualCore
+module GaussianBAI.Certs.K4TailB2Data
+module GaussianBAI.K4.Tails
+module GaussianBAI.Certs.K4CenterBallTypes
+module GaussianBAI.Certs.K4CenterBallB_Int
+module GaussianBAI.Certs.K4CenterBallB_S1
+module GaussianBAI.Certs.K4CenterBallB_S2
+module GaussianBAI.Certs.K4CenterBallB_S34
+module GaussianBAI.Certs.K4CenterBallB
+module GaussianBAI.Certs.K4CenterBallA
+module GaussianBAI.Certs.K4CenterBallData
+module GaussianBAI.Certs.K4CornerBallData
+module GaussianBAI.K4.Balls
+module GaussianBAI.K4.ReplaySpec
+module GaussianBAI.K4.IntDualSound
+module GaussianBAI.K4.ReplaySound
+module GaussianBAI
+Library audit passed for 61 modules, 4920 declarations, 2605 theorem entries
+'BAIReview.bundle_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAIReview.ordered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BAIReview.global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 70 named declarations matched the snapshot. Library coverage matched the source tree.
+[4/5] Checking failure cases
+...
+----------------------------------------------------------------------
+Ran 3 tests in 1.245s
+
+OK
+[5/5] Replaying the K=4 slice and interior certificates
+[Params] PASS: alpha=11/25, k1=11/25, k2=13/25, cmax=11/25, D_LAM=10000, D_F=100000
+[Part 6 - Slice 0] PASS: 7369 dual + 316 center + 6 corner leaves verified (kernel-proved ReplaySpec, ZERO floats)!
+[Part 6 - Slice 1] PASS: 10576 dual + 358 center + 5 corner leaves verified (kernel-proved ReplaySpec, ZERO floats)!
+[Part 6 - Slice 2] PASS: 2685 dual + 120 center + 4 corner leaves verified (kernel-proved ReplaySpec, ZERO floats)!
+[Part 6 - Slice 3] PASS: 1886 dual + 75 center + 4 corner leaves verified (kernel-proved ReplaySpec, ZERO floats)!
+[Part 7 - Interior] PASS: 322846 dual + 6973 center + 9164 empty leaves verified (kernel-proved ReplaySpec, ZERO floats)!
+========================================================================
+LEAN 4 NATIVE REPLAYER: PARTS 6 & 7 (362387 LEAVES = 345362 dual + 7842 center + 19 corner + 9164 empty) 100% VERIFIED!
+========================================================================
+Typed slice grid sizes: [100, 100, 100, 100]
+Typed interior grid size: 175
+PASS — native evaluation of BAIReview.checkBundle returned true
+PASS — Lean library, axiom checks and both K=4 replays
+
+real	5m16.345s
+user	5m8.370s
+sys	0m8.366s

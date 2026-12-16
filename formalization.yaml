@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: GaussianBAI
+  description: >-
+    Deterministic bounds for fixed-budget Gaussian best-arm identification with
+    a known minimum gap, including variance inequalities, converse constructions
+    and finite certificates for the three- and four-arm cases.
+  authors: ["singletaps"]
+  license: "MIT"
+sources:
+  - title: "不同最佳臂之间的方差下界"
+    id: "docs/方差引理.md"
+    type: manuscript
+    relationship: formalizes
+    location: "Finite matrix inequality"
+  - title: "三、四臂的固定阈值障碍与带参考值的精确解"
+    id: "docs/小臂数与参考值.md"
+    type: manuscript
+    relationship: formalizes
+    location: "Cutoff counterexamples and reference variance bound"
+  - title: "三、四臂无参考值高斯最优臂识别的极小极大错误指数"
+    id: "docs/三四臂无参考值.md"
+    type: manuscript
+    relationship: formalizes
+    location: "Selected deterministic components of Theorems 1–9 and Proposition 1"
+  - title: "已知最小间隔的固定预算高斯最优臂识别"
+    id: "docs/高斯最优臂识别.md"
+    type: manuscript
+    relationship: background
+  - title: "固定预算复合最优臂识别的有限维变分刻画"
+    id: "docs/复合模型的指数.md"
+    type: manuscript
+    relationship: background
+classification:
+  arxiv: ["stat.ML", "math.ST"]
+status:
+  scope: "Partial formalization of deterministic statements. See FORMALIZATION.md."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: GaussianBAI.Base.variance_lower
+      file: lean/GaussianBAI/Base/Main.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: GaussianBAI.Base.variance_with_reference
+      file: lean/GaussianBAI/Base/Complete.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: GaussianBAI.theorem3_k3_lower_bound
+      file: lean/GaussianBAI/Theorem3_K3LowerBound.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: GaussianBAI.K4.part4_giant_origin_center_ball
+      file: lean/GaussianBAI/K4/Balls.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: GaussianBAI.Theorem7.theorem7_causal_boundary
+      file: lean/GaussianBAI/Theorem7_K3SharpConverse.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: GaussianBAI.Theorem8.theorem8_exact_limit
+      file: lean/GaussianBAI/Theorem8_K3HjiCeiling.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: BAIReview.global_bound
+      file: lean/ReviewAssembly.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      note: "Conditional on acceptance by BAIReview.checkBundle. The archive is evaluated natively."
+    - declaration: GaussianBAI.Theorem9.theorem9B_universal_3inst_floor
+      file: lean/GaussianBAI/Theorem9_K3ThreeInstFloor.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: ["Gemini"]
+      prompting_notes: "Initial formalization, deterministic Bellman recursion and four-arm checker soundness."
+    - method: agent
+      framework: "Codex"
+      prompting_notes: "Statement review, causal boundary result, conditional global assembly, second reader and reproduction."
+fidelity:
+  divergences: >-
+    The library treats deterministic claims. For the four-arm global bound, the
+    check on the supplied archive is executed natively. The Gaussian sampling
+    and asymptotic change-of-measure arguments remain in the manuscripts.
+review:
+  status: agent-reviewed
+  notes: "Selected statements and local verification runs reviewed. No peer review claimed."
+alignment:
+  namespace: GaussianBAI
+  notes: "See FORMALIZATION.md for the section-by-section mapping."

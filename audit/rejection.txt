@@ -1,0 +1,8 @@
+k4_review 1 uncaught exception: typed certificate rejected
+k4_review 1 uncaught exception: duplicate grid cell
+k4_replay 1 Slice 0 FAILED: EXACT INTEGER DUAL FAILED on Slice 0
+k4_replay 1 Missing required field in params (alpha, k1, k2, cmax, D_LAM, D_F)
+k4_replay 1 Slice 0 FAILED: Slice 0: negative block index (-1, 0, 0)
+k4_replay 1 Unexpected slice key '4'
+k4_replay 1 Trailing non-whitespace data at byte 96
+k4_replay 1 Duplicate slice key '0'

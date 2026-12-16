@@ -1,0 +1,25 @@
+name = "GaussianBAI"
+version = "1.0.0"
+defaultTargets = ["GaussianBAI"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "GaussianBAI"
+
+[[lean_exe]]
+name = "k4_replay"
+root = "GaussianBAI.K4.Replay"
+
+[[lean_lib]]
+name = "ReviewSpec"
+
+[[lean_exe]]
+name = "k4_review"
+root = "ReviewNative"

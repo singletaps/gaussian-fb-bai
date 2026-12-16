@@ -1,0 +1,16 @@
+# Local Lean output
+.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+
+# Python and temporary output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+k4_certificate.json
+.DS_Store
+Thumbs.db
