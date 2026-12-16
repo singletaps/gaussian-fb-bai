@@ -1,5 +1,7 @@
 # Fixed-budget Gaussian best-arm identification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25286116.svg)](https://doi.org/10.5281/zenodo.25286116)
+
 **Research draft · Partial Lean 4 formalization · Exact certificate checks**
 
 How much does knowing a reference level help an adaptive sampling rule? The

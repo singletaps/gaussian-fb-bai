@@ -3,6 +3,7 @@ message: "If you use or reference this research draft or Lean 4 formalization, p
 type: software
 title: "GaussianBAI — Deterministic bounds and certificates for fixed-budget Gaussian best-arm identification"
 version: "1.0.0"
+doi: "10.5281/zenodo.25286116"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/singletaps/gaussian-fb-bai"
